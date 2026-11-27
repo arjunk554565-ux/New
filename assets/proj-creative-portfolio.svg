@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Photography and web design portfolio concept preview">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090909"/>
+      <stop offset="100%" stop-color="#150202"/>
+    </linearGradient>
+    <linearGradient id="img1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a3a3a"/>
+      <stop offset="55%" stop-color="#161616"/>
+      <stop offset="100%" stop-color="#4a0808"/>
+    </linearGradient>
+    <linearGradient id="img2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#101010"/>
+      <stop offset="60%" stop-color="#2a2a2a"/>
+      <stop offset="100%" stop-color="#6b0000"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ff2a2a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff2a2a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#pbg)"/>
+
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="64" y="92" font-size="18" font-weight="bold" fill="#ffffff" letter-spacing="6">STILL / MOTION</text>
+    <text x="1136" y="92" font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.4" letter-spacing="3" text-anchor="end">01 — 04</text>
+    <path d="M64 118H1136" stroke="#ffffff" stroke-opacity="0.12"/>
+
+    <!-- big image -->
+    <g>
+      <rect x="64" y="158" width="640" height="520" fill="url(#img1)"/>
+      <ellipse cx="384" cy="380" rx="230" ry="180" fill="url(#spot)" filter="url(#blur1)"/>
+      <g stroke="#ffffff" stroke-opacity="0.16" fill="none">
+        <path d="M64 158h640v520H64z"/>
+        <path d="M384 158v520M64 418h640"/>
+      </g>
+      <text x="100" y="628" font-size="46" font-weight="bold" fill="#ffffff" letter-spacing="-1">LIGHT STUDY</text>
+      <text x="100" y="660" font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.45" letter-spacing="4">PHOTOGRAPHY / EDITORIAL</text>
+    </g>
+
+    <!-- small image -->
+    <g>
+      <rect x="736" y="158" width="400" height="248" fill="url(#img2)"/>
+      <g stroke="#ffffff" stroke-opacity="0.14" fill="none"><path d="M736 158h400v248H736z"/></g>
+      <circle cx="930" cy="282" r="54" fill="none" stroke="#ffffff" stroke-opacity="0.28"/>
+      <circle cx="930" cy="282" r="18" fill="#ff2a2a" fill-opacity="0.6"/>
+      <text x="760" y="376" font-family="monospace" font-size="10" fill="#ffffff" fill-opacity="0.45" letter-spacing="3">FRAME 02</text>
+    </g>
+
+    <!-- typography block -->
+    <g>
+      <rect x="736" y="430" width="400" height="248" fill="#0d0d0d" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="764" y="524" font-size="58" font-weight="bold" fill="#ffffff" letter-spacing="-2">TYPE</text>
+      <text x="764" y="584" font-size="58" font-weight="bold" fill="none" stroke="#ff2a2a" stroke-opacity="0.8" letter-spacing="-2">SETS</text>
+      <text x="764" y="620" font-size="58" font-weight="bold" fill="none" stroke="#ffffff" stroke-opacity="0.3" letter-spacing="-2">THE PACE</text>
+    </g>
+
+    <!-- footer strip -->
+    <path d="M64 722H1136" stroke="#ffffff" stroke-opacity="0.12"/>
+    <g font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.35" letter-spacing="3">
+      <text x="64" y="764">WEB DESIGN CONCEPT</text>
+      <text x="600" y="764" text-anchor="middle">FULL-BLEED / MINIMAL CHROME</text>
+      <text x="1136" y="764" text-anchor="end">CASE STUDY 05</text>
+    </g>
+
+    <g stroke="#ffffff" stroke-opacity="0.2">
+      <path d="M64 800h300M64 814h180M1136 800h-240M1136 814h-140"/>
+    </g>
+    <rect x="64" y="794" width="52" height="4" fill="#ff0000"/>
+    <rect x="1084" y="794" width="52" height="4" fill="#ff0000"/>
+  </g>
+</svg>

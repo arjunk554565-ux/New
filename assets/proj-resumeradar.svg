@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="ResumeRadar resume analysis concept preview">
+  <defs>
+    <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080808"/>
+      <stop offset="70%" stop-color="#0b0b0b"/>
+      <stop offset="100%" stop-color="#1a0202"/>
+    </linearGradient>
+    <radialGradient id="rg" cx="72%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#ff0000" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff0000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#rbg)"/>
+  <rect width="1200" height="900" fill="url(#rg)"/>
+
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="68" y="86" font-size="19" font-weight="bold" fill="#ffffff" letter-spacing="5">RESUMERADAR</text>
+    <text x="68" y="110" font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.35" letter-spacing="3">DOCUMENT ANALYSIS / CONCEPT</text>
+    <rect x="1010" y="66" width="122" height="34" fill="none" stroke="#ff0000" stroke-opacity="0.6"/>
+    <text x="1071" y="88" font-family="monospace" font-size="11" fill="#ff3b3b" letter-spacing="3" text-anchor="middle">SCAN</text>
+
+    <!-- document -->
+    <g>
+      <rect x="68" y="164" width="420" height="626" fill="#f7f7f7"/>
+      <rect x="68" y="164" width="420" height="66" fill="#101010"/>
+      <text x="96" y="206" font-size="20" font-weight="bold" fill="#ffffff" letter-spacing="2">CANDIDATE.CV</text>
+      <text x="450" y="206" font-family="monospace" font-size="10" fill="#ffffff" fill-opacity="0.5" text-anchor="end">PDF</text>
+
+      <g fill="#c9c9c9">
+        <rect x="96" y="270" width="180" height="12"/>
+        <rect x="96" y="294" width="120" height="8"/>
+      </g>
+      <g fill="#dcdcdc">
+        <rect x="96" y="336" width="364" height="7"/>
+        <rect x="96" y="354" width="330" height="7"/>
+        <rect x="96" y="372" width="348" height="7"/>
+        <rect x="96" y="390" width="240" height="7"/>
+        <rect x="96" y="428" width="364" height="7"/>
+        <rect x="96" y="446" width="300" height="7"/>
+      </g>
+      <!-- highlighted keywords -->
+      <rect x="94" y="332" width="86" height="15" fill="#ff0000" fill-opacity="0.28"/>
+      <rect x="94" y="424" width="120" height="15" fill="#ff0000" fill-opacity="0.28"/>
+      <rect x="300" y="406" width="98" height="13" fill="#111111" fill-opacity="0.1"/>
+
+      <g fill="#dcdcdc">
+        <rect x="96" y="500" width="364" height="7"/>
+        <rect x="96" y="518" width="320" height="7"/>
+        <rect x="96" y="536" width="352" height="7"/>
+      </g>
+
+      <!-- scan beam -->
+      <rect x="68" y="560" width="420" height="2" fill="#ff0000"/>
+      <rect x="68" y="520" width="420" height="40" fill="#ff0000" fill-opacity="0.07"/>
+    </g>
+
+    <!-- radar -->
+    <g transform="translate(560 400)">
+      <circle r="196" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+      <circle r="146" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle r="96" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle r="46" fill="none" stroke="#ff0000" stroke-opacity="0.35"/>
+      <path d="M-196 0H196M0 -196V196" stroke="#ffffff" stroke-opacity="0.07"/>
+      <path d="M0 0 138 -138A196 196 0 0 1 196 0Z" fill="#ff0000" fill-opacity="0.14"/>
+      <circle r="196" fill="none" stroke="#ff0000" stroke-opacity="0.35" stroke-dasharray="2 8"/>
+      <g fill="#ff2a2a">
+        <circle cx="80" cy="-60" r="4"/><circle cx="-110" cy="-70" r="3.5"/>
+        <circle cx="40" cy="120" r="3"/><circle cx="-60" cy="40" r="4.5"/>
+      </g>
+      <text y="-14" text-anchor="middle" font-size="64" font-weight="bold" fill="#ffffff">78</text>
+      <text y="18" text-anchor="middle" font-family="monospace" font-size="10" fill="#ffffff" fill-opacity="0.45" letter-spacing="4">MATCH SCORE</text>
+    </g>
+
+    <!-- keyword bars -->
+    <g>
+      <text x="820" y="628" font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.4" letter-spacing="3">KEYWORD COVERAGE</text>
+      <g fill="#ffffff" fill-opacity="0.08">
+        <rect x="820" y="648" width="300" height="6"/>
+        <rect x="820" y="690" width="300" height="6"/>
+        <rect x="820" y="732" width="300" height="6"/>
+      </g>
+      <g fill="#ff0000">
+        <rect x="820" y="648" width="246" height="6"/>
+        <rect x="820" y="690" width="186" height="6"/>
+        <rect x="820" y="732" width="132" height="6"/>
+      </g>
+      <g font-family="monospace" font-size="9" fill="#ffffff" fill-opacity="0.35" letter-spacing="1">
+        <text x="820" y="672">REACT</text>
+        <text x="820" y="714">STRUCTURE</text>
+        <text x="820" y="756">IMPACT</text>
+      </g>
+    </g>
+
+    <rect x="68" y="806" width="1064" height="1" fill="#ffffff" fill-opacity="0.1"/>
+    <text x="68" y="840" font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.3" letter-spacing="3">ANALYSIS ENGINE / SELF-INITIATED CONCEPT</text>
+  </g>
+</svg>

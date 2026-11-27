@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#ff1a1a" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#a80000" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b2b2b"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2a2a" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#ff2a2a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ff2a2a" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1200" fill="#060606"/>
+  <rect width="900" height="1200" fill="url(#grid)"/>
+  <ellipse cx="450" cy="470" rx="430" ry="470" fill="url(#glow)"/>
+
+  <!-- silhouette -->
+  <g opacity="0.96">
+    <circle cx="450" cy="440" r="132" fill="url(#body)"/>
+    <path d="M450 552c-146 0-238 104-256 244-8 62-12 178-12 404h536c0-226-4-342-12-404-18-140-110-244-256-244Z" fill="url(#body)"/>
+    <path d="M450 552c-146 0-238 104-256 244-8 62-12 178-12 404h124c0-206 8-330 32-450 22-112 70-176 112-198Z" fill="url(#rim)" opacity="0.35"/>
+  </g>
+
+  <!-- broken glass fragments -->
+  <g fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5">
+    <path d="M96 210 208 148l46 96-104 66z"/>
+    <path d="M700 780l92-42 34 78-84 52z"/>
+    <path d="M112 900l66-30 24 54-58 38z"/>
+    <path d="M690 150l70 30-30 66-64-28z"/>
+  </g>
+
+  <!-- frame -->
+  <rect x="26" y="26" width="848" height="1148" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+  <path d="M26 26h120M26 26v120" stroke="#ff1a1a" stroke-width="2"/>
+  <path d="M874 1174h-120M874 1174v-120" stroke="#ff1a1a" stroke-width="2"/>
+
+  <!-- labels -->
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="985" fill="#ffffff" fill-opacity="0.9" font-size="30" letter-spacing="15" font-weight="bold">YOUR PORTRAIT</text>
+    <text x="450" y="1022" fill="#ff2a2a" font-size="15" letter-spacing="8">REPLACE THIS PLACEHOLDER</text>
+    <text x="450" y="1068" fill="#ffffff" fill-opacity="0.34" font-size="14" letter-spacing="3">assets/portrait-placeholder.svg  →  your photo (3:4)</text>
+  </g>
+
+  <text x="54" y="86" fill="#ffffff" fill-opacity="0.45" font-family="monospace" font-size="15" letter-spacing="6">01 / PORTRAIT</text>
+  <text x="846" y="1126" fill="#ffffff" fill-opacity="0.45" font-family="monospace" font-size="15" letter-spacing="6" text-anchor="end">MIRZAPUR · IN</text>
+</svg>

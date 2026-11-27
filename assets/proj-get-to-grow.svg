@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Get To Grow website concept preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c0c0c"/>
+      <stop offset="55%" stop-color="#080808"/>
+      <stop offset="100%" stop-color="#180202"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="78%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#ff0000" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff0000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff0000"/>
+      <stop offset="100%" stop-color="#5c0000"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <rect width="1200" height="900" fill="url(#g1)"/>
+
+  <!-- browser chrome -->
+  <g>
+    <rect x="60" y="66" width="1080" height="768" fill="#0a0a0a" stroke="#ffffff" stroke-opacity="0.12"/>
+    <rect x="60" y="66" width="1080" height="54" fill="#111111"/>
+    <circle cx="92" cy="93" r="6" fill="#ff2a2a"/>
+    <circle cx="116" cy="93" r="6" fill="#ffffff" fill-opacity="0.2"/>
+    <circle cx="140" cy="93" r="6" fill="#ffffff" fill-opacity="0.2"/>
+    <rect x="182" y="84" width="300" height="18" fill="#ffffff" fill-opacity="0.06"/>
+    <text x="960" y="99" font-family="monospace" font-size="13" fill="#ffffff" fill-opacity="0.35" letter-spacing="3">GETTOGROW.STUDIO</text>
+  </g>
+
+  <!-- nav -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="108" y="180" font-size="18" font-weight="bold" fill="#ffffff" letter-spacing="4">GET TO GROW</text>
+    <g fill="#ffffff" fill-opacity="0.45" font-size="12" letter-spacing="2">
+      <text x="760" y="180">WORK</text>
+      <text x="830" y="180">ABOUT</text>
+      <text x="905" y="180">CONTACT</text>
+    </g>
+    <rect x="988" y="160" width="112" height="30" fill="url(#bar)"/>
+    <text x="1044" y="180" font-size="11" font-weight="bold" fill="#ffffff" letter-spacing="2" text-anchor="middle">START</text>
+
+    <!-- headline -->
+    <text x="108" y="330" font-size="86" font-weight="bold" fill="#ffffff" letter-spacing="-2">GROW</text>
+    <text x="108" y="416" font-size="86" font-weight="bold" fill="none" stroke="#ffffff" stroke-opacity="0.45" letter-spacing="-2">BEYOND</text>
+    <text x="108" y="476" font-size="26" font-weight="bold" fill="#ff2a2a" letter-spacing="8">STARTUP WEBSITE CONCEPT</text>
+
+    <g fill="#ffffff" fill-opacity="0.4" font-size="14">
+      <text x="110" y="524">A growth platform for teams that refuse to stand still.</text>
+      <text x="110" y="548">Positioning, narrative and interface in one system.</text>
+    </g>
+
+    <rect x="108" y="590" width="180" height="48" fill="#ff0000"/>
+    <text x="198" y="619" font-size="12" font-weight="bold" fill="#ffffff" letter-spacing="3" text-anchor="middle">GET STARTED</text>
+    <rect x="304" y="590" width="150" height="48" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="379" y="619" font-size="12" fill="#ffffff" fill-opacity="0.7" letter-spacing="3" text-anchor="middle">SEE MORE</text>
+  </g>
+
+  <!-- stat cards -->
+  <g>
+    <rect x="700" y="268" width="380" height="120" fill="#111111" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="700" y="268" width="3" height="120" fill="#ff0000"/>
+    <text x="730" y="316" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">3.4×</text>
+    <text x="730" y="346" font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.4" letter-spacing="3">GROWTH SIGNAL</text>
+    <rect x="700" y="404" width="380" height="120" fill="#111111" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="700" y="404" width="3" height="120" fill="#ffffff" fill-opacity="0.3"/>
+    <text x="730" y="452" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">24/7</text>
+    <text x="730" y="482" font-family="monospace" font-size="11" fill="#ffffff" fill-opacity="0.4" letter-spacing="3">ALWAYS ON</text>
+    <path d="M700 600 800 540 900 580 1000 500 1080 470" fill="none" stroke="#ff0000" stroke-width="3"/>
+    <path d="M700 600 800 540 900 580 1000 500 1080 470V660H700Z" fill="#ff0000" fill-opacity="0.12"/>
+  </g>
+
+  <!-- bars -->
+  <g>
+    <rect x="108" y="680" width="360" height="8" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="108" y="680" width="232" height="8" fill="url(#bar)"/>
+    <rect x="108" y="704" width="360" height="8" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="108" y="704" width="164" height="8" fill="#ffffff" fill-opacity="0.25"/>
+  </g>
+</svg>

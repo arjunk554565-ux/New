@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#050505" />
+
+  <title>Arjun Kumar — Creative Frontend Developer</title>
+  <meta name="description" content="Arjun Kumar is a creative frontend developer from Mirzapur, India, building modern websites, creative digital experiences and visually engaging designs." />
+  <meta name="author" content="Arjun Kumar" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="Arjun Kumar, creative frontend developer, web design, web development, frontend developer Mirzapur, graphic design, portfolio" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Arjun Kumar — Creative Frontend Developer" />
+  <meta property="og:description" content="Design. Develop. Create. Innovate. Creative frontend developer building modern websites and digital experiences." />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arjun Kumar — Creative Frontend Developer" />
+  <meta name="twitter:description" content="Design. Develop. Create. Innovate." />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <noscript>
+    <style>
+      .loader, .cursor, .grain, .particles { display: none !important; }
+      .mobile-menu { display: none; }
+      .nav-toggle { display: none; }
+      body { overflow: auto !important; }
+    </style>
+  </noscript>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Arjun Kumar",
+      "jobTitle": "Creative Frontend Developer",
+      "description": "Creative frontend developer and freelance designer building modern websites and digital experiences.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mirzapur",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "knowsAbout": ["Web Design", "Web Development", "Graphic Design", "Content Creation", "Tech Support"]
+    }
+  </script>
+</head>
+
+<body>
+  <!-- ============ OVERLAYS ============ -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><span class="cursor__label"></span></div>
+  </div>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__eyebrow">PORTFOLIO / 2026</span>
+      <span class="loader__brand">ARJUN<span>KUMAR</span></span>
+      <div class="loader__bar"><i></i></div>
+      <span class="loader__count">0</span>
+    </div>
+    <div class="loader__curtain"></div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" data-cursor="home" aria-label="Arjun Kumar — home">
+      <span class="brand__mark">AK</span>
+      <span class="brand__text">ARJUN KUMAR<em>CREATIVE DEVELOPER</em></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#work" data-cursor="view">WORK</a>
+      <a href="#about" data-cursor="view">ABOUT</a>
+      <a href="#services" data-cursor="view">SERVICES</a>
+      <a href="#stack" data-cursor="view">STACK</a>
+      <a href="#contact" data-cursor="view">CONTACT</a>
+    </nav>
+
+    <a class="header-cta" href="#contact" data-cursor="connect">
+      <span>LET'S TALK</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#work"><span>01</span>WORK</a>
+      <a href="#about"><span>02</span>ABOUT</a>
+      <a href="#services"><span>03</span>SERVICES</a>
+      <a href="#stack"><span>04</span>STACK</a>
+      <a href="#contact"><span>05</span>CONTACT</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span>MIRZAPUR, UTTAR PRADESH, INDIA</span>
+      <span>DESIGN. DEVELOP. CREATE. INNOVATE.</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="smoke smoke--a"></div>
+        <div class="smoke smoke--b"></div>
+        <div class="smoke smoke--c"></div>
+        <div class="hero__grid"></div>
+        <div class="hero__flare"></div>
+      </div>
+
+      <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow reveal-up">
+            <span class="eyebrow__dot"></span>
+            CREATIVE DEVELOPER — MIRZAPUR, INDIA
+          </p>
+
+          <h1 class="hero__title" data-parallax="10">
+            <span class="hero__line" data-split>ARJUN</span>
+            <span class="hero__line hero__line--outline" data-split>KUMAR</span>
+          </h1>
+
+          <p class="hero__subtitle reveal-up">CREATIVE FRONTEND DEVELOPER</p>
+
+          <p class="hero__tagline reveal-up">
+            <span class="quote-mark">“</span>I TURN CREATIVE IDEAS INTO DIGITAL EXPERIENCES.<span class="quote-mark">”</span>
+          </p>
+
+          <p class="hero__intro reveal-up">
+            I'm Arjun Kumar, a creative frontend developer passionate about building modern websites,
+            creative digital experiences and visually engaging designs.
+          </p>
+
+          <div class="hero__actions reveal-up">
+            <a class="btn btn--primary magnetic" href="#work" data-cursor="explore">
+              <span>EXPLORE MY WORK</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn--ghost magnetic" href="#contact" data-cursor="connect">
+              <span>LET'S CONNECT</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </a>
+          </div>
+
+          <div class="hero__meta reveal-up">
+            <div><span>BASED IN</span><strong>INDIA / IN</strong></div>
+            <div><span>FOCUS</span><strong>WEB · DESIGN · CREATIVE</strong></div>
+            <div><span>STATUS</span><strong class="is-live">OPEN TO WORK</strong></div>
+          </div>
+        </div>
+
+        <div class="hero__portrait" data-parallax="24">
+          <div class="portrait" id="portraitStack">
+            <div class="portrait__glow" aria-hidden="true"></div>
+            <div class="portrait__frame">
+              <!-- Portrait: save the photo as assets/arjun-portrait.jpg (or change src below).
+                   Falls back to the placeholder automatically if the file is missing. -->
+              <img
+                src="assets/arjun-portrait.jpg"
+                alt="Arjun Kumar, creative frontend developer"
+                width="900"
+                height="1200"
+                id="portraitImage"
+                onerror="this.onerror=null;this.src='assets/portrait-placeholder.svg'"
+              />
+              <div class="portrait__scan" aria-hidden="true"></div>
+              <div class="portrait__corner portrait__corner--tl" aria-hidden="true"></div>
+              <div class="portrait__corner portrait__corner--br" aria-hidden="true"></div>
+              <span class="portrait__tag">PORTRAIT / 01</span>
+            </div>
+
+            <div class="shards" aria-hidden="true">
+              <i class="shard shard--1"></i>
+              <i class="shard shard--2"></i>
+              <i class="shard shard--3"></i>
+              <i class="shard shard--4"></i>
+              <i class="shard shard--5"></i>
+              <i class="shard shard--6"></i>
+            </div>
+
+            <div class="portrait__plate" aria-hidden="true">
+              <span>CREATIVE</span><span>DEVELOPER</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__rail" aria-hidden="true">
+        <span>SCROLL</span>
+        <i></i>
+      </div>
+
+      <div class="hero__social" aria-label="Social links (replace with your own)">
+        <!-- Replace the href values with your real profile URLs -->
+        <a href="#" data-pending="Add your GitHub URL in index.html" aria-label="GitHub">GH</a>
+        <a href="#" data-pending="Add your LinkedIn URL in index.html" aria-label="LinkedIn">LI</a>
+        <a href="#" data-pending="Add your Instagram URL in index.html" aria-label="Instagram">IG</a>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>DESIGN</span><i>◆</i><span>DEVELOP</span><i>◆</i><span>CREATE</span><i>◆</i><span>INNOVATE</span><i>◆</i>
+        <span>DESIGN</span><i>◆</i><span>DEVELOP</span><i>◆</i><span>CREATE</span><i>◆</i><span>INNOVATE</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" id="stats" aria-label="Statistics">
+      <div class="stats__head reveal-up">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>BY THE NUMBERS</p>
+        <p class="stats__note">
+          Placeholder figures — <strong>edit <code>STATS</code> in <code>js/main.js</code></strong> to show verified numbers.
+        </p>
+      </div>
+
+      <div class="stats__grid">
+        <!-- Values are intentionally empty. Set them in js/main.js → STATS -->
+        <div class="stat reveal-up" data-stat="projects">
+          <div class="stat__value"><span class="stat__num">—</span><em class="stat__plus"></em></div>
+          <h3 class="stat__label">Projects Completed</h3>
+          <p class="stat__desc">Personal builds, concepts and experiments.</p>
+          <span class="stat__ghost" aria-hidden="true">01</span>
+        </div>
+
+        <div class="stat reveal-up" data-stat="tech">
+          <div class="stat__value"><span class="stat__num">—</span><em class="stat__plus"></em></div>
+          <h3 class="stat__label">Technologies Explored</h3>
+          <p class="stat__desc">Tools and frameworks learned along the way.</p>
+          <span class="stat__ghost" aria-hidden="true">02</span>
+        </div>
+
+        <div class="stat reveal-up" data-stat="services">
+          <div class="stat__value"><span class="stat__num">—</span><em class="stat__plus"></em></div>
+          <h3 class="stat__label">Creative Services</h3>
+          <p class="stat__desc">Design, development, content and support.</p>
+          <span class="stat__ghost" aria-hidden="true">03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="works" id="work">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal-up"><span class="eyebrow__dot"></span>PORTFOLIO / SELECTED</p>
+          <h2 class="section-title reveal-up" data-split>SELECTED WORKS.</h2>
+        </div>
+        <p class="section-kicker reveal-up">
+          Personal projects and self-initiated concepts — not client commissions.
+          Live links and repositories are added once each build is public.
+        </p>
+      </div>
+
+      <div class="works__grid">
+        <article class="work work--wide tilt reveal-up">
+          <div class="work__media">
+            <!-- Replace these SVGs with real project screenshots -->
+            <img src="assets/proj-get-to-grow.svg" alt="Get To Grow — startup website concept preview" width="1200" height="900" loading="lazy" />
+            <span class="work__badge">CONCEPT / PERSONAL</span>
+            <span class="work__index">01</span>
+          </div>
+          <div class="work__body">
+            <div class="work__head">
+              <h3>GET TO GROW</h3>
+              <span class="work__type">STARTUP WEBSITE CONCEPT</span>
+            </div>
+            <p class="work__desc">
+              A bold, conversion-focused landing experience for an early-stage startup — built around a
+              strong visual hierarchy, confident type and a clear path to sign-up.
+            </p>
+            <ul class="work__stack" aria-label="Technology stack">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>GSAP</li>
+            </ul>
+            <div class="work__actions">
+              <a class="btn btn--sm" href="#" data-pending="Live link coming soon — add the URL in index.html" data-cursor="view">
+                <span>VIEW PROJECT</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work tilt reveal-up">
+          <div class="work__media">
+            <img src="assets/proj-vayupulse.svg" alt="VayuPulse — web application concept preview" width="1200" height="900" loading="lazy" />
+            <span class="work__badge">CONCEPT / PERSONAL</span>
+            <span class="work__index">02</span>
+          </div>
+          <div class="work__body">
+            <div class="work__head">
+              <h3>VAYUPULSE</h3>
+              <span class="work__type">WEB APPLICATION CONCEPT</span>
+            </div>
+            <p class="work__desc">
+              An air-quality visualisation concept: live readings translated into a calm, readable dashboard
+              with motion that guides attention instead of competing for it.
+            </p>
+            <ul class="work__stack" aria-label="Technology stack">
+              <li>JavaScript</li><li>React</li><li>REST API</li><li>CSS3</li>
+            </ul>
+            <div class="work__actions">
+              <a class="btn btn--sm" href="#" data-pending="Live link coming soon — add the URL in index.html" data-cursor="view">
+                <span>VIEW PROJECT</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work tilt reveal-up">
+          <div class="work__media">
+            <img src="assets/proj-resumeradar.svg" alt="ResumeRadar — resume analysis application concept preview" width="1200" height="900" loading="lazy" />
+            <span class="work__badge">CONCEPT / PERSONAL</span>
+            <span class="work__index">03</span>
+          </div>
+          <div class="work__body">
+            <div class="work__head">
+              <h3>RESUMERADAR</h3>
+              <span class="work__type">RESUME ANALYSIS APPLICATION</span>
+            </div>
+            <p class="work__desc">
+              A resume screening concept that highlights keyword coverage and structural gaps, turning a dense
+              document into a short list of actionable improvements.
+            </p>
+            <ul class="work__stack" aria-label="Technology stack">
+              <li>React</li><li>JavaScript</li><li>JSON</li><li>UX Design</li>
+            </ul>
+            <div class="work__actions">
+              <a class="btn btn--sm" href="#" data-pending="Live link coming soon — add the URL in index.html" data-cursor="view">
+                <span>VIEW PROJECT</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work tilt reveal-up">
+          <div class="work__media">
+            <img src="assets/proj-srishti-ai.svg" alt="Srishti AI — AI assistant concept preview" width="1200" height="900" loading="lazy" />
+            <span class="work__badge">CONCEPT / PERSONAL</span>
+            <span class="work__index">04</span>
+          </div>
+          <div class="work__body">
+            <div class="work__head">
+              <h3>SRISHTI AI</h3>
+              <span class="work__type">AI ASSISTANT CONCEPT</span>
+            </div>
+            <p class="work__desc">
+              A conversational assistant interface designed for clarity: quiet typography, visible context and
+              an interaction rhythm that keeps the user oriented.
+            </p>
+            <ul class="work__stack" aria-label="Technology stack">
+              <li>React</li><li>JavaScript</li><li>API Integration</li>
+            </ul>
+            <div class="work__actions">
+              <a class="btn btn--sm" href="#" data-pending="Live link coming soon — add the URL in index.html" data-cursor="view">
+                <span>VIEW PROJECT</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work work--wide tilt reveal-up">
+          <div class="work__media">
+            <img src="assets/proj-creative-portfolio.svg" alt="Creative portfolio — photography and web design concept preview" width="1200" height="900" loading="lazy" />
+            <span class="work__badge">DESIGN CONCEPT</span>
+            <span class="work__index">05</span>
+          </div>
+          <div class="work__body">
+            <div class="work__head">
+              <h3>CREATIVE PORTFOLIO</h3>
+              <span class="work__type">PHOTOGRAPHY &amp; WEB DESIGN CONCEPT</span>
+            </div>
+            <p class="work__desc">
+              A photography-led portfolio study where the images set the pace — full-bleed frames, restrained
+              motion and typography that steps back.
+            </p>
+            <ul class="work__stack" aria-label="Technology stack">
+              <li>Web Design</li><li>HTML5</li><li>CSS3</li><li>GSAP</li>
+            </ul>
+            <div class="work__actions">
+              <a class="btn btn--sm" href="#" data-pending="Live link coming soon — add the URL in index.html" data-cursor="view">
+                <span>VIEW PROJECT</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <span class="watermark" aria-hidden="true">ARJUN</span>
+
+      <div class="about__grid">
+        <div class="about__media reveal-up">
+          <div class="about__frame">
+            <!-- Same portrait file as the hero; falls back to the placeholder if missing -->
+            <img
+              src="assets/arjun-portrait.jpg"
+              alt="Arjun Kumar, creative frontend developer"
+              width="900"
+              height="1200"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='assets/portrait-placeholder.svg'"
+            />
+            <span class="about__stamp">EST. MIRZAPUR</span>
+          </div>
+          <div class="about__caption">
+            <span>CREATIVE DEVELOPER</span>
+            <span>FREELANCE DESIGNER</span>
+          </div>
+        </div>
+
+        <div class="about__copy">
+          <p class="eyebrow reveal-up"><span class="eyebrow__dot"></span>THE PERSON BEHIND THE PIXELS</p>
+          <h2 class="section-title reveal-up" data-split>ABOUT ARJUN.</h2>
+
+          <p class="about__lead reveal-up">
+            I'm Arjun Kumar, a creative frontend developer from Mirzapur, India. I love combining creativity
+            and technology to build modern, responsive and visually engaging digital experiences.
+          </p>
+          <p class="about__text reveal-up">
+            My interests include web development, graphic design, content creation and exploring innovative
+            technology. I continuously work on improving my technical and creative skills while building
+            meaningful digital projects.
+          </p>
+
+          <dl class="about__facts reveal-up">
+            <div><dt>LOCATION</dt><dd>Mirzapur, Uttar Pradesh, India</dd></div>
+            <div><dt>ROLE</dt><dd>Creative Developer · Freelance Designer &amp; Developer</dd></div>
+            <div><dt>FOCUS</dt><dd>Web design &amp; development, graphic design, content, tech support</dd></div>
+          </dl>
+
+          <a class="btn btn--primary magnetic reveal-up" href="#contact" data-cursor="connect">
+            <span>WORK WITH ME</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal-up"><span class="eyebrow__dot"></span>CAPABILITIES</p>
+          <h2 class="section-title reveal-up" data-split>WHAT I DO.</h2>
+        </div>
+        <p class="section-kicker reveal-up">Four disciplines, one obsession: making the work feel considered.</p>
+      </div>
+
+      <ul class="service-list">
+        <li class="service reveal-up" data-cursor="hover">
+          <a href="#contact">
+            <span class="service__num">01</span>
+            <div class="service__main">
+              <h3>WEB DESIGN &amp; DEVELOPMENT</h3>
+              <p>Creating modern, responsive and visually attractive websites.</p>
+            </div>
+            <span class="service__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </span>
+          </a>
+        </li>
+        <li class="service reveal-up" data-cursor="hover">
+          <a href="#contact">
+            <span class="service__num">02</span>
+            <div class="service__main">
+              <h3>GRAPHIC DESIGN</h3>
+              <p>Designing creative visuals and digital graphics.</p>
+            </div>
+            <span class="service__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </span>
+          </a>
+        </li>
+        <li class="service reveal-up" data-cursor="hover">
+          <a href="#contact">
+            <span class="service__num">03</span>
+            <div class="service__main">
+              <h3>CONTENT CREATION</h3>
+              <p>Creating engaging digital content and creative experiences.</p>
+            </div>
+            <span class="service__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </span>
+          </a>
+        </li>
+        <li class="service reveal-up" data-cursor="hover">
+          <a href="#contact">
+            <span class="service__num">04</span>
+            <div class="service__main">
+              <h3>TECH SUPPORT</h3>
+              <p>Providing technical assistance and digital solutions.</p>
+            </div>
+            <span class="service__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="stack" id="stack">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal-up"><span class="eyebrow__dot"></span>TOOLKIT</p>
+          <h2 class="section-title reveal-up" data-split>MY TECH STACK.</h2>
+        </div>
+        <p class="section-kicker reveal-up">
+          The tools I build with — listed as a working toolkit, not a proficiency claim.
+        </p>
+      </div>
+
+      <div class="stack__grid">
+        <article class="tech reveal-up" data-cursor="hover">
+          <div class="tech__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 3h16l-1.6 17L12 22l-6.4-2L4 3Z" /><path d="M8.5 7.5h7l-.5 6-3 1-3-1-.2-2.5" /></svg>
+          </div>
+          <h3>HTML5</h3>
+          <p>Semantic, accessible structure and clean document architecture.</p>
+          <span class="tech__tag">MARKUP</span>
+        </article>
+
+        <article class="tech reveal-up" data-cursor="hover">
+          <div class="tech__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 3l1.7 18L12 22l7.3-1L21 3H3Z" /><path d="M8 8h8l-.6 8-3.4.9-3.4-.9" /></svg>
+          </div>
+          <h3>CSS3</h3>
+          <p>Layout systems, fluid typography, motion and visual detail.</p>
+          <span class="tech__tag">STYLING</span>
+        </article>
+
+        <article class="tech reveal-up" data-cursor="hover">
+          <div class="tech__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" /><path d="M10 8v5a2 2 0 1 1-3 1.7M17 9h-4v2.5h3V15h-3" /></svg>
+          </div>
+          <h3>JAVASCRIPT</h3>
+          <p>Interaction logic, DOM behaviour and interface state.</p>
+          <span class="tech__tag">LOGIC</span>
+        </article>
+
+        <article class="tech reveal-up" data-cursor="hover">
+          <div class="tech__icon tech__icon--spin" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" /><ellipse cx="12" cy="12" rx="10" ry="4.2" /><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)" /><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)" /></svg>
+          </div>
+          <h3>REACT</h3>
+          <p>Component-driven interfaces and reusable frontend patterns.</p>
+          <span class="tech__tag">FRAMEWORK</span>
+        </article>
+
+        <article class="tech reveal-up" data-cursor="hover">
+          <div class="tech__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 18c3-9 6-13 9-13s6 4 9 13" /><path d="M7.5 18h9" /><circle cx="12" cy="9" r="1.4" /></svg>
+          </div>
+          <h3>GSAP</h3>
+          <p>Timeline-driven animation, ScrollTrigger and cinematic motion.</p>
+          <span class="tech__tag">MOTION</span>
+        </article>
+
+        <article class="tech reveal-up" data-cursor="hover">
+          <div class="tech__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="1.5" /><path d="M8 21h8M12 17v4M6.5 8h11M6.5 11.5h7" /></svg>
+          </div>
+          <h3>RESPONSIVE DESIGN</h3>
+          <p>Mobile-first layouts that hold up from phone to widescreen.</p>
+          <span class="tech__tag">CRAFT</span>
+        </article>
+      </div>
+
+      <p class="stack__note reveal-up">
+        Levels are intentionally not displayed. Add verified proficiency in
+        <code>index.html</code> when you're ready to publish it.
+      </p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__bg" aria-hidden="true"><div class="smoke smoke--d"></div></div>
+
+      <div class="contact__grid">
+        <div class="contact__copy">
+          <p class="eyebrow reveal-up"><span class="eyebrow__dot"></span>CONTACT</p>
+          <h2 class="section-title section-title--xl reveal-up" data-split>LET'S BUILD SOMETHING EPIC.</h2>
+          <p class="contact__sub reveal-up">
+            Have an idea, project or collaboration in mind? Let's turn it into something extraordinary.
+          </p>
+
+          <ul class="contact__list reveal-up">
+            <li>
+              <span>EMAIL</span>
+              <!-- Replace with your real email address -->
+              <a href="#" data-pending="Add your email address in index.html" data-cursor="copy">your@email.com <em>(placeholder)</em></a>
+            </li>
+            <li>
+              <span>LINKEDIN</span>
+              <a href="#" data-pending="Add your LinkedIn profile URL in index.html" data-cursor="open">linkedin.com/in/your-profile <em>(placeholder)</em></a>
+            </li>
+            <li>
+              <span>GITHUB</span>
+              <a href="#" data-pending="Add your GitHub profile URL in index.html" data-cursor="open">github.com/your-username <em>(placeholder)</em></a>
+            </li>
+            <li>
+              <span>INSTAGRAM</span>
+              <a href="#" data-pending="Add your Instagram profile URL in index.html" data-cursor="open">instagram.com/your-handle <em>(placeholder)</em></a>
+            </li>
+          </ul>
+
+          <p class="contact__loc reveal-up">MIRZAPUR, UTTAR PRADESH, INDIA</p>
+        </div>
+
+        <form class="form reveal-up" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">FULL NAME</label>
+              <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required />
+              <span class="field__line"></span>
+            </div>
+            <div class="field">
+              <label for="email">EMAIL ADDRESS</label>
+              <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required />
+              <span class="field__line"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="subject">SUBJECT</label>
+            <input id="subject" name="subject" type="text" placeholder="Project, collaboration, idea…" required />
+            <span class="field__line"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">MESSAGE</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about what you're building…" required></textarea>
+            <span class="field__line"></span>
+          </div>
+
+          <div class="form__foot">
+            <button class="btn btn--primary magnetic" type="submit" data-cursor="send">
+              <span>SEND MESSAGE</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+            </button>
+            <p class="form__hint" id="formHint" role="status" aria-live="polite">
+              Sends through your email client.
+            </p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <h2 class="footer__name" data-split>ARJUN KUMAR</h2>
+      <p class="footer__role">CREATIVE FRONTEND DEVELOPER</p>
+    </div>
+
+    <div class="footer__mid">
+      <p class="footer__quote">“CRAFTED WITH CREATIVITY &amp; CODE.”</p>
+      <div class="footer__social">
+        <!-- Replace hrefs with your real profiles -->
+        <a href="#" data-pending="Add your GitHub URL in index.html" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.3 5.4 2.6 5.4 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V20" /></svg>
+        </a>
+        <a href="#" data-pending="Add your LinkedIn URL in index.html" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M7 10v7M7 7v.01M11 17v-4a2.5 2.5 0 0 1 5 0v4" /></svg>
+        </a>
+        <a href="#" data-pending="Add your Instagram URL in index.html" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5v.01" /></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> ARJUN KUMAR — ALL RIGHTS RESERVED.</span>
+      <span>DESIGN. DEVELOP. CREATE. INNOVATE.</span>
+      <a href="#top" data-cursor="top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
